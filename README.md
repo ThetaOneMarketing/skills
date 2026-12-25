@@ -16,7 +16,7 @@ page of findings. It never changes anything.
 | Skill | What it does | Login needed |
 |---|---|---|
 | **ask-joey** | The front door. Two or three questions, then which audit to run and in what order. Also answers marketing questions using Joey's rules. | None. Works in a plain chat. |
-| **website-audit** | Your site on a phone: can they call, does the form land, a page per service and town, speed, trust, tracking. | None |
+| **website-audit** | Six scores for your site: how it looks, how it speaks to your customer, how easy you are to reach, how the pages are set up, and if Google and AI apps can read it. Then a fix list. | None |
 | **local-seo-audit** | Your Google listing (the map) and the regular results: category, reviews, phone match, where you show up for each service in each town, and who's beating you. | None. Google sign-in adds your listing's call counts and Search Console. |
 | **google-ads-audit** | Where the ad money went: what counts as a lead, location and network settings, the search terms report, wasted spend, auto-apply, who owns the account. | Signed in to Google Ads, read access is enough. |
 
