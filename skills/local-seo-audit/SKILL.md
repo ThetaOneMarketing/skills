@@ -52,7 +52,7 @@ Keep a simple table. Five services × four towns is twenty searches; that's fine
 
 **5. Name who wins.** From the table, list the three companies that appear most often in the map packs. For each, open their listing and note: primary category, review count, rating, number of photos, and whether their website has a page for that town. Now you can say *why* they win, not just that they do. Same for the top two organic results on their most important search: what page is ranking (a service page? a town page? a home page?).
 
-**6. The website, from Google's side.** Search `site:theirdomain.com`. How many pages does Google know about? Are there pages for each service? For each town? If the website audit was already run, read `website-audit/findings.md` and don't repeat it; just connect the dots ("no town page for Frisco, and you're nowhere for Frisco").
+**6. The website, from Google's side.** Search `site:theirdomain.com`. How many pages does Google know about? Are there pages for each service? For each town? If the website audit was already run, read `website-audit/report.md` and don't repeat it; just connect the dots ("no town page for Frisco, and you're nowhere for Frisco").
 
 **7. If signed in to Search Console**, open it, last 3 months: total clicks, top 20 queries, top 10 pages. Is anything but their own name bringing clicks? Which pages? Screenshot. If nobody ever set up Search Console, say so; it's free and it's the only way to see what Google sends them.
 
